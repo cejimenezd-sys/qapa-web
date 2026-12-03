@@ -914,6 +914,106 @@ section{
   }
 }
 
+
+/* =========================
+   REGALOS NAVIDEÑOS QAPA
+========================= */
+.christmas-gifts{
+  background:linear-gradient(180deg,#171512 0%,#241b16 100%);
+  color:#FFF9F0;
+}
+.christmas-gifts .section-heading .mini{color:#F7C454;}
+.christmas-gifts .section-heading h2{color:#FFF4DF;}
+.christmas-gifts .section-heading p{color:#e6d8c5;}
+.christmas-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px;
+  align-items:stretch;
+}
+.christmas-card{
+  background:#FFF9F0;
+  color:#171512;
+  border:1px solid rgba(247,196,84,.45);
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 14px 34px rgba(0,0,0,.22);
+  display:flex;
+  flex-direction:column;
+}
+.christmas-card img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:2/3;
+  object-fit:contain;
+  background:#f4eadb;
+}
+.christmas-card-info{
+  padding:17px 16px 18px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.christmas-card-info h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:27px;
+  line-height:1.1;
+  color:#61483C;
+  margin-bottom:5px;
+}
+.christmas-card-info p{
+  font-size:11px;
+  color:#75675e;
+  margin-bottom:14px;
+}
+.christmas-card-info a{
+  display:block;
+  margin-top:auto;
+  padding:11px 14px;
+  border-radius:24px;
+  background:#171512;
+  color:#F7C454;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.4px;
+  transition:.2s;
+}
+.christmas-card-info a:hover{background:#F7C454;color:#171512;}
+.christmas-note{
+  margin:30px auto 0;
+  max-width:760px;
+  text-align:center;
+  color:#e6d8c5;
+  font-size:12px;
+}
+@media(max-width:1000px){.christmas-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){
+  .christmas-grid{grid-template-columns:1fr;gap:20px;max-width:430px;margin:auto;}
+  .christmas-card img{aspect-ratio:2/3;object-fit:contain;}
+  .christmas-card-info h3{font-size:29px;}
+}
+
+
+/* POP-UP TEMPORADA NAVIDEÑA QAPA */
+.qapa-xmas-overlay{position:fixed;inset:0;z-index:100000;background:rgba(12,10,8,.76);display:flex;align-items:center;justify-content:center;padding:18px;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s ease;}
+.qapa-xmas-overlay.is-visible{opacity:1;visibility:visible;}
+.qapa-xmas-modal{position:relative;width:min(760px,100%);max-height:92vh;overflow:auto;background:linear-gradient(145deg,#201812,#39281d);border:1px solid rgba(247,196,84,.65);border-radius:22px;padding:34px 30px 28px;text-align:center;color:#fff8ed;box-shadow:0 24px 80px rgba(0,0,0,.48);}
+.qapa-xmas-close{position:absolute;right:13px;top:11px;width:38px;height:38px;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:27px;line-height:1;cursor:pointer;}
+.qapa-xmas-kicker{color:#f7c454;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:700;margin:0 0 8px;}
+.qapa-xmas-modal h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,5vw,48px);line-height:1.02;color:#fff2d9;margin:0 25px 9px;}
+.qapa-xmas-intro{color:#eadbca;font-size:14px;margin:0 auto 20px;max-width:520px;}
+.qapa-xmas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 auto 22px;}
+.qapa-xmas-item{background:#fff9f0;color:#604839;border-radius:12px;overflow:hidden;text-align:center;}
+.qapa-xmas-item img{display:block;width:100%;height:175px;object-fit:contain;background:#f4eadb;}
+.qapa-xmas-item strong{display:block;font-family:'Cormorant Garamond',serif;font-size:19px;padding:8px 5px 0;}
+.qapa-xmas-item small{display:block;font-size:10px;color:#75675e;padding:0 5px 10px;}
+.qapa-xmas-cta{display:inline-block;background:#f7c454;color:#211810;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.7px;padding:14px 25px;border-radius:30px;transition:.2s;}
+.qapa-xmas-cta:hover{background:#fff0cc;transform:translateY(-1px);}
+.qapa-xmas-foot{font-size:10px;color:#cdbba7;margin:13px 0 0;}
+@media(max-width:600px){.qapa-xmas-modal{padding:32px 15px 22px;border-radius:17px;}.qapa-xmas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}.qapa-xmas-item img{height:135px;}.qapa-xmas-item strong{font-size:18px;}.qapa-xmas-intro{font-size:12px;margin-bottom:15px;}}
+
 /* =========================
    BENEFICIOS
 ========================= */
@@ -2831,6 +2931,7 @@ height:auto;
   <a href="#inicio">Inicio</a>
   <a href="#productos">Productos</a>
   <a href="#colecciones">Colecciones</a>
+  <a href="#regalos-navidenos">Regalos navideños</a>
   <a href="#historia">Nuestra historia</a>
     <a href="#instagram">Instagram</a> 
     <a href="#pedidos-especiales">PEDIDOS ESPECIALES</a>
@@ -3602,6 +3703,57 @@ height:auto;
 </div>
 </section>
 
+
+<section class="christmas-gifts" id="regalos-navidenos">
+  <div class="section-inner">
+    <div class="section-heading">
+      <div class="mini">Edición especial de Navidad</div>
+      <h2>Regalos navideños QAPA</h2>
+      <p>Detalles especiales para compartir, agradecer y celebrar esta Navidad. Elige tu modelo y presentación.</p>
+    </div>
+
+    <div class="christmas-grid">
+      <article class="christmas-card">
+        <img src="encanto-andino-grande.png" alt="Encanto Andino, bandeja grande QAPA" loading="lazy">
+        <div class="christmas-card-info">
+          <h3>Encanto Andino</h3>
+          <p>Bandeja grande · 34 × 24 cm</p>
+          <a href="https://wa.me/51955691007?text=Hola%20QAPA%2C%20quisiera%20informaci%C3%B3n%20sobre%20Encanto%20Andino%20-%20bandeja%20grande." target="_blank" rel="noopener">COMPRAR POR WHATSAPP</a>
+        </div>
+      </article>
+
+      <article class="christmas-card">
+        <img src="encanto-andino-pequena.png" alt="Encanto Andino, bandeja pequeña QAPA" loading="lazy">
+        <div class="christmas-card-info">
+          <h3>Encanto Andino</h3>
+          <p>Bandeja pequeña · 25 × 15 cm</p>
+          <a href="https://wa.me/51955691007?text=Hola%20QAPA%2C%20quisiera%20informaci%C3%B3n%20sobre%20Encanto%20Andino%20-%20bandeja%20peque%C3%B1a." target="_blank" rel="noopener">COMPRAR POR WHATSAPP</a>
+        </div>
+      </article>
+
+      <article class="christmas-card">
+        <img src="noche-dorada-grande.png" alt="Noche Dorada, bandeja grande QAPA" loading="lazy">
+        <div class="christmas-card-info">
+          <h3>Noche Dorada</h3>
+          <p>Bandeja grande · 34 × 24 cm</p>
+          <a href="https://wa.me/51955691007?text=Hola%20QAPA%2C%20quisiera%20informaci%C3%B3n%20sobre%20Noche%20Dorada%20-%20bandeja%20grande." target="_blank" rel="noopener">COMPRAR POR WHATSAPP</a>
+        </div>
+      </article>
+
+      <article class="christmas-card">
+        <img src="noche-dorada-pequena.png" alt="Noche Dorada, bandeja pequeña QAPA" loading="lazy">
+        <div class="christmas-card-info">
+          <h3>Noche Dorada</h3>
+          <p>Bandeja pequeña · 25 × 15 cm</p>
+          <a href="https://wa.me/51955691007?text=Hola%20QAPA%2C%20quisiera%20informaci%C3%B3n%20sobre%20Noche%20Dorada%20-%20bandeja%20peque%C3%B1a." target="_blank" rel="noopener">COMPRAR POR WHATSAPP</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="christmas-note">También preparamos detalles para intercambios, reuniones familiares y eventos corporativos. Escríbenos para consultar disponibilidad y pedidos especiales.</p>
+  </div>
+</section>
+
 <section class="special-orders" id="pedidos-especiales">
 
   <div class="section-inner">
@@ -3714,6 +3866,7 @@ height:auto;
   <a href="#inicio">Inicio</a>
       <a href="#productos">Productos</a>
       <a href="#colecciones">Colecciones</a>
+      <a href="#regalos-navidenos">Regalos navideños</a>
       <a href="#historia">Nuestra historia</a>
       <a href="#pedidos-especiales">Pedidos especiales</a>
 
@@ -6519,7 +6672,46 @@ document.getElementById("fruitInfoModal").addEventListener("click", function(eve
          border-radius:14px;">
   </div>
 </div>
-</body>
-</html>
+
+<div class="qapa-xmas-overlay" id="qapaXmasPopup" aria-hidden="true">
+  <div class="qapa-xmas-modal" role="dialog" aria-modal="true" aria-labelledby="qapaXmasTitle">
+    <button class="qapa-xmas-close" type="button" aria-label="Cerrar" onclick="closeQapaXmasPopup()">×</button>
+    <p class="qapa-xmas-kicker">Edición especial · Navidad QAPA</p>
+    <h2 id="qapaXmasTitle">Esta Navidad, regala momentos especiales</h2>
+    <p class="qapa-xmas-intro">Descubre nuestras presentaciones navideñas, creadas para compartir, agradecer y celebrar.</p>
+    <div class="qapa-xmas-grid">
+      <div class="qapa-xmas-item"><img src="encanto-andino-grande.png" alt="Encanto Andino, bandeja grande"><strong>Encanto Andino</strong><small>Bandeja grande</small></div>
+      <div class="qapa-xmas-item"><img src="encanto-andino-pequena.png" alt="Encanto Andino, bandeja pequeña"><strong>Encanto Andino</strong><small>Bandeja pequeña</small></div>
+      <div class="qapa-xmas-item"><img src="noche-dorada-grande.png" alt="Noche Dorada, bandeja grande"><strong>Noche Dorada</strong><small>Bandeja grande</small></div>
+      <div class="qapa-xmas-item"><img src="noche-dorada-pequena.png" alt="Noche Dorada, bandeja pequeña"><strong>Noche Dorada</strong><small>Bandeja pequeña</small></div>
+    </div>
+    <a class="qapa-xmas-cta" href="#regalos-navidenos" onclick="closeQapaXmasPopup()">DESCUBRIR LOS REGALOS</a>
+    <p class="qapa-xmas-foot">Edición por tiempo limitado · Temporada navideña</p>
+  </div>
+</div>
+<script>
+(function(){
+  function showPopup(){
+    try { if (sessionStorage.getItem('qapaXmasPopupSeen')) return; } catch(e) {}
+    var popup=document.getElementById('qapaXmasPopup');
+    if(!popup) return;
+    popup.classList.add('is-visible');
+    popup.setAttribute('aria-hidden','false');
+    try { sessionStorage.setItem('qapaXmasPopupSeen','1'); } catch(e) {}
+  }
+  window.closeQapaXmasPopup=function(){
+    var popup=document.getElementById('qapaXmasPopup');
+    if(!popup) return;
+    popup.classList.remove('is-visible');
+    popup.setAttribute('aria-hidden','true');
+  };
+  document.addEventListener('DOMContentLoaded',function(){
+    setTimeout(showPopup,3000);
+    var popup=document.getElementById('qapaXmasPopup');
+    if(popup) popup.addEventListener('click',function(e){if(e.target===popup) closeQapaXmasPopup();});
+  });
+})();
+</script>
+
 </body>
 </html>
